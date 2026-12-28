@@ -1,0 +1,18 @@
+  2 git status                                                                                                                                          
+   3 dir                                                                                                                                                 
+   4 ls                                                                                                                                                  
+   5 clear                                                                                                                                               
+   6 git status                                                                                                                                          
+   7 git status                                                                                                                                          
+   8 git add testing.py                                                                                                                                  
+   9 git status                                                                                                                                          
+  10 git commit -m "added testing files"                                                                                                                 
+  11 git status                                                                                                                                          
+  12 re testing/py                                                                                                                                       
+  13 rm testing.py                                                                                                                                       
+  14 ls                                                                                                                                                  
+ git status                                                                                                                                          
+ git restore testing.py                                                                                                                              
+ git status                                                                                                                                          
+  18 ls                                                                                                                                                  
+  19 clear 
